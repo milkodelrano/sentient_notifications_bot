@@ -1,0 +1,30 @@
+╔═══════════════════════════════════════════════════════════════╗
+║   ЯК ЗАХОСТИТИ БОТА НА ХМАРІ (ЩОБ ПРАЦЮВАВ 24/7)            ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📖 Відкрийте файл: ROZGORTANNYA_KROK_ZA_KROKOM.md
+   Там детальна покрокова інструкція!
+
+⚡ ШВИДКИЙ СТАРТ:
+
+1. Створіть репозиторій на GitHub:
+   https://github.com/new
+   Назва: sentient-notifications-bot
+
+2. Завантажте код:
+   cd "/Users/orestkurilo/Downloads/Notifications Agent"
+   git remote add origin https://github.com/ВАШ_USERNAME/sentient-notifications-bot.git
+   git push -u origin main
+
+3. Розгорніть на Railway:
+   https://railway.app → Login with GitHub → New Project → Deploy from GitHub
+
+4. Додайте змінну BOT_TOKEN:
+   Railway → Variables → New Variable
+   Name: BOT_TOKEN
+   Value: 8462907737:AAHTOBa_fDmqsE_TvEONBqmAC7yzgLK-4dA
+
+✅ ГОТОВО! Бот працює 24/7!
+
+📋 Деталі в файлі: ROZGORTANNYA_KROK_ZA_KROKOM.md
+

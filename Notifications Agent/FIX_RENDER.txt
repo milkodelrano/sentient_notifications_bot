@@ -1,0 +1,66 @@
+═══════════════════════════════════════════════════════════════
+  ВИПРАВЛЕННЯ ПОМИЛКИ: "Could not open requirements file"
+═══════════════════════════════════════════════════════════════
+
+ПОМИЛКА: Render не може знайти requirements.txt
+
+═══════════════════════════════════════════════════════════════
+  РІШЕННЯ:
+═══════════════════════════════════════════════════════════════
+
+Крок 1: Завантажте оновлений код на GitHub
+
+Відкрийте термінал і виконайте:
+
+    cd "/Users/orestkurilo/Downloads/Notifications Agent"
+    git push
+
+═══════════════════════════════════════════════════════════════
+
+Крок 2: У Render Dashboard змініть налаштування
+
+1. Відкрийте ваш сервіс в Render
+2. Перейдіть в "Settings"
+3. Перевірте налаштування:
+
+   Root Directory: залиште ПУСТИМ (або поставте "/")
+   
+   Build Command:
+   pip install --upgrade pip && pip install -r requirements.txt
+   
+   Start Command:
+   python3 bot.py
+
+4. Переконайтеся що файли є в репозиторії:
+   ✅ requirements.txt
+   ✅ bot.py
+   ✅ subscriptions.json
+
+5. Натисніть "Save Changes"
+
+6. Натисніть "Manual Deploy" → "Deploy latest commit"
+
+═══════════════════════════════════════════════════════════════
+
+Крок 3: Альтернатива - Створіть новий сервіс
+
+Якщо вище не спрацювало:
+
+1. Видаліть старий сервіс в Render
+2. Створіть новий "Web Service"
+3. Налаштування:
+   - Environment: Python 3
+   - Root Directory: залиште ПУСТИМ
+   - Build Command: pip install --upgrade pip && pip install -r requirements.txt
+   - Start Command: python3 bot.py
+   - Environment Variable: BOT_TOKEN = 8462907737:AAHTOBa_fDmqsE_TvEONBqmAC7yzgLK-4dA
+
+═══════════════════════════════════════════════════════════════
+
+ВАЖЛИВО:
+- Root Directory має бути ПУСТИМ або "/"
+- Build Command має бути: pip install -r requirements.txt
+- Переконайтеся що requirements.txt є в корені репозиторію
+
+═══════════════════════════════════════════════════════════════
+

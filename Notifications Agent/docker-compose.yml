@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    environment:
+      - BOT_TOKEN=${BOT_TOKEN:-8462907737:AAHTOBa_fDmqsE_TvEONBqmAC7yzgLK-4dA}
+    volumes:
+      - ./subscriptions.json:/app/subscriptions.json
+    container_name: sentient-notifications-bot
+
+
+
+
